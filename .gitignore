@@ -1,0 +1,47 @@
+# ignore environment files
+/__pycache__/
+.pytest_cache/
+**/__pycache__/
+/.vscode/
+
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+
+*.log
+
+# local-only configuration
+.env
+.env.*
+!.env.example
+API.key.yaml
+dict_model_path.json
+configs/API.key.yaml
+configs/dict_model_path.json
+inference/configs/API.key.yaml
+inference/configs/dict_model_path.json
+
+# generated or downloaded data and local symlinks
+/dataset_raw
+/dataset_raw_prompt
+/result/
+/result_*
+/performance/
+/performance_*
+/log/
+/azure/
+/gcp/
+/deepseek/
+
+# analysis scratch files
+/analysis/*/output/
+
+# generated experiment data and outputs
+/experiment/*/generated/
+/experiment/*/result*/
+/experiment/*/performance*/
+/experiment/*/output/
+/experiment/cot_few_shot/teacher_dataset/
+/experiment/cot_few_shot/teacher_result/
+/experiment/overall_performance/task_scores.csv

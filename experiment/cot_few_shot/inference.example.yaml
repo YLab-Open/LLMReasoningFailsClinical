@@ -1,0 +1,22 @@
+engine: vllm
+mode: test
+
+experiments:
+  - [direct, greedy, 42]
+  - [cot, greedy, 42]
+  - [direct-5-shot, greedy, 42]
+  - [cot-5-shot, greedy, 42]
+
+batch_size: 8
+save_input: true
+gpu_memory_util: 0.80
+max_token_all: 8192
+max_token_input: 7168
+max_token_output: 1024
+
+dir_dataset: experiment/cot_few_shot/generated
+dir_result: experiment/cot_few_shot/result
+
+tasks:
+  - Example-Classification
+  - Example-Extraction

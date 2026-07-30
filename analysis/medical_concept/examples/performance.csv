@@ -1,0 +1,11 @@
+model,task,id,direct_score,cot_score,language,cot_valid,input_text,reasoning_trace
+Model-A,Task-A,1,80,55,English,1,Patient has diabetes and hypertension,The note mentions fever
+Model-A,Task-A,2,82,65,English,1,Patient has diabetes and hypertension,Diabetes is relevant
+Model-A,Task-A,3,84,72,English,1,Patient has diabetes and hypertension,Diabetes is relevant but fever is unsupported
+Model-A,Task-A,4,86,82,English,1,Patient has diabetes and hypertension,Diabetes and hypertension are both relevant
+Model-A,Task-A,5,88,87,English,1,Patient has diabetes hypertension and neuropathy,Diabetes hypertension and neuropathy support the answer
+Model-B,Task-A,1,76,48,English,1,Patient has asthma and cough,The note mentions edema
+Model-B,Task-A,2,78,58,English,1,Patient has asthma and cough,Asthma is relevant
+Model-B,Task-A,3,80,66,English,1,Patient has asthma and cough,Asthma is relevant but edema is unsupported
+Model-B,Task-A,4,82,78,English,1,Patient has asthma and cough,Asthma and cough are both relevant
+Model-B,Task-A,5,84,83,English,1,Patient has asthma cough and wheeze,Asthma cough and wheeze support the answer

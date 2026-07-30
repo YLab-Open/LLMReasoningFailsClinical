@@ -1,0 +1,74 @@
+[
+  {
+    "id": "example-clf-train-001",
+    "split": "train",
+    "language": "en",
+    "type": "classification",
+    "instruction": "Determine whether the synthetic note explicitly states that the patient currently has a fever. Return your answer in the following format. DO NOT GIVE ANY EXPLANATION:\nAnswer: yes\nor\nAnswer: no",
+    "input": "Synthetic note: Temperature is 38.4 C and the assessment documents fever.",
+    "output": "Answer: yes"
+  },
+  {
+    "id": "example-clf-train-002",
+    "split": "train",
+    "language": "en",
+    "type": "classification",
+    "instruction": "Determine whether the synthetic note explicitly states that the patient currently has a fever. Return your answer in the following format. DO NOT GIVE ANY EXPLANATION:\nAnswer: yes\nor\nAnswer: no",
+    "input": "Synthetic note: Temperature is 36.8 C. The patient denies fever or chills.",
+    "output": "Answer: no"
+  },
+  {
+    "id": "example-clf-train-003",
+    "split": "train",
+    "language": "en",
+    "type": "classification",
+    "instruction": "Determine whether the synthetic note explicitly states that the patient currently has a fever. Return your answer in the following format. DO NOT GIVE ANY EXPLANATION:\nAnswer: yes\nor\nAnswer: no",
+    "input": "Synthetic note: The assessment lists an acute febrile illness with a temperature of 39.0 C.",
+    "output": "Answer: yes"
+  },
+  {
+    "id": "example-clf-train-004",
+    "split": "train",
+    "language": "en",
+    "type": "classification",
+    "instruction": "Determine whether the synthetic note explicitly states that the patient currently has a fever. Return your answer in the following format. DO NOT GIVE ANY EXPLANATION:\nAnswer: yes\nor\nAnswer: no",
+    "input": "Synthetic note: The patient reports cough. Temperature is not recorded and fever is not mentioned.",
+    "output": "Answer: no"
+  },
+  {
+    "id": "example-clf-train-005",
+    "split": "train",
+    "language": "en",
+    "type": "classification",
+    "instruction": "Determine whether the synthetic note explicitly states that the patient currently has a fever. Return your answer in the following format. DO NOT GIVE ANY EXPLANATION:\nAnswer: yes\nor\nAnswer: no",
+    "input": "Synthetic note: Fever began this morning; measured temperature is 38.1 C.",
+    "output": "Answer: yes"
+  },
+  {
+    "id": "example-clf-dev-001",
+    "split": "dev",
+    "language": "en",
+    "type": "classification",
+    "instruction": "Determine whether the synthetic note explicitly states that the patient currently has a fever. Return your answer in the following format. DO NOT GIVE ANY EXPLANATION:\nAnswer: yes\nor\nAnswer: no",
+    "input": "Synthetic note: The patient is afebrile with a temperature of 36.9 C.",
+    "output": "Answer: no"
+  },
+  {
+    "id": "example-clf-test-001",
+    "split": "test",
+    "language": "en",
+    "type": "classification",
+    "instruction": "Determine whether the synthetic note explicitly states that the patient currently has a fever. Return your answer in the following format. DO NOT GIVE ANY EXPLANATION:\nAnswer: yes\nor\nAnswer: no",
+    "input": "Synthetic note: On arrival, temperature is 38.7 C and fever is documented.",
+    "output": "Answer: yes"
+  },
+  {
+    "id": "example-clf-test-002",
+    "split": "test",
+    "language": "en",
+    "type": "classification",
+    "instruction": "Determine whether the synthetic note explicitly states that the patient currently has a fever. Return your answer in the following format. DO NOT GIVE ANY EXPLANATION:\nAnswer: yes\nor\nAnswer: no",
+    "input": "Synthetic note: Review of systems is negative for fever. Temperature is 37.0 C.",
+    "output": "Answer: no"
+  }
+]

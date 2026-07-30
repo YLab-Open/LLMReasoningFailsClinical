@@ -1,0 +1,74 @@
+[
+  {
+    "id": "example-gen-train-001",
+    "split": "train",
+    "language": "en",
+    "type": "generation",
+    "instruction": "Rewrite the synthetic clinical statement as one concise sentence while preserving all stated facts. Return your answer in the following format. DO NOT GIVE ANY EXPLANATION:\nSummary: <sentence>",
+    "input": "Synthetic note: Cough for two days. No shortness of breath. Drinking fluids.",
+    "output": "Summary: The patient has had a cough for two days without shortness of breath and is drinking fluids."
+  },
+  {
+    "id": "example-gen-train-002",
+    "split": "train",
+    "language": "en",
+    "type": "generation",
+    "instruction": "Rewrite the synthetic clinical statement as one concise sentence while preserving all stated facts. Return your answer in the following format. DO NOT GIVE ANY EXPLANATION:\nSummary: <sentence>",
+    "input": "Synthetic note: Headache improved. Acetaminophen taken once. No nausea.",
+    "output": "Summary: The headache improved after one dose of acetaminophen, and there is no nausea."
+  },
+  {
+    "id": "example-gen-train-003",
+    "split": "train",
+    "language": "en",
+    "type": "generation",
+    "instruction": "Rewrite the synthetic clinical statement as one concise sentence while preserving all stated facts. Return your answer in the following format. DO NOT GIVE ANY EXPLANATION:\nSummary: <sentence>",
+    "input": "Synthetic note: Appetite normal. Mild sore throat since yesterday. Afebrile.",
+    "output": "Summary: The patient has had a mild sore throat since yesterday, with normal appetite and no fever."
+  },
+  {
+    "id": "example-gen-train-004",
+    "split": "train",
+    "language": "en",
+    "type": "generation",
+    "instruction": "Rewrite the synthetic clinical statement as one concise sentence while preserving all stated facts. Return your answer in the following format. DO NOT GIVE ANY EXPLANATION:\nSummary: <sentence>",
+    "input": "Synthetic note: Walks daily. Reports mild knee stiffness in the morning. No falls.",
+    "output": "Summary: The patient walks daily and reports mild morning knee stiffness without falls."
+  },
+  {
+    "id": "example-gen-train-005",
+    "split": "train",
+    "language": "en",
+    "type": "generation",
+    "instruction": "Rewrite the synthetic clinical statement as one concise sentence while preserving all stated facts. Return your answer in the following format. DO NOT GIVE ANY EXPLANATION:\nSummary: <sentence>",
+    "input": "Synthetic note: Sleep improved to seven hours nightly. No daytime drowsiness.",
+    "output": "Summary: Sleep has improved to seven hours per night without daytime drowsiness."
+  },
+  {
+    "id": "example-gen-dev-001",
+    "split": "dev",
+    "language": "en",
+    "type": "generation",
+    "instruction": "Rewrite the synthetic clinical statement as one concise sentence while preserving all stated facts. Return your answer in the following format. DO NOT GIVE ANY EXPLANATION:\nSummary: <sentence>",
+    "input": "Synthetic note: Nasal congestion improving. Saline spray used twice daily.",
+    "output": "Summary: Nasal congestion is improving with saline spray used twice daily."
+  },
+  {
+    "id": "example-gen-test-001",
+    "split": "test",
+    "language": "en",
+    "type": "generation",
+    "instruction": "Rewrite the synthetic clinical statement as one concise sentence while preserving all stated facts. Return your answer in the following format. DO NOT GIVE ANY EXPLANATION:\nSummary: <sentence>",
+    "input": "Synthetic note: Back discomfort after gardening. Better with rest. No leg weakness.",
+    "output": "Summary: Back discomfort after gardening improves with rest, and there is no leg weakness."
+  },
+  {
+    "id": "example-gen-test-002",
+    "split": "test",
+    "language": "en",
+    "type": "generation",
+    "instruction": "Rewrite the synthetic clinical statement as one concise sentence while preserving all stated facts. Return your answer in the following format. DO NOT GIVE ANY EXPLANATION:\nSummary: <sentence>",
+    "input": "Synthetic note: Mild fatigue this week. Eating normally. Denies dizziness.",
+    "output": "Summary: The patient reports mild fatigue this week, is eating normally, and denies dizziness."
+  }
+]

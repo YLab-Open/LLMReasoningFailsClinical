@@ -1,0 +1,33 @@
+model,model_type,model_domain,task_type,direct_score,cot_score
+gpt-4o,Proprietary,General,Text Classification,69.2,68.8
+gpt-4o,Proprietary,General,Normalization and Coding,8.6,7.2
+gpt-4o,Proprietary,General,Semantic Similarity,47.9,41.9
+gpt-4o,Proprietary,General,Natural Language Inference,87.4,85.6
+gpt-4o,Proprietary,General,Event Extraction,29.1,23.3
+gpt-4o,Proprietary,General,Named Entity Recognition,45.3,39.2
+gpt-4o,Proprietary,General,Question Answering,16.8,14.4
+gpt-4o,Proprietary,General,Summarization,33.5,29.2
+Qwen2.5-72B-Instruct,Open-Source,General,Text Classification,68.5,67.3
+Qwen2.5-72B-Instruct,Open-Source,General,Normalization and Coding,4.3,5.9
+Qwen2.5-72B-Instruct,Open-Source,General,Semantic Similarity,47.6,44.6
+Qwen2.5-72B-Instruct,Open-Source,General,Natural Language Inference,83.4,80.0
+Qwen2.5-72B-Instruct,Open-Source,General,Event Extraction,27.7,21.5
+Qwen2.5-72B-Instruct,Open-Source,General,Named Entity Recognition,38.0,36.4
+Qwen2.5-72B-Instruct,Open-Source,General,Question Answering,17.8,15.6
+Qwen2.5-72B-Instruct,Open-Source,General,Summarization,33.8,26.5
+Llama-3.3-70B-Instruct,Open-Source,General,Text Classification,65.3,65.1
+Llama-3.3-70B-Instruct,Open-Source,General,Normalization and Coding,5.3,6.2
+Llama-3.3-70B-Instruct,Open-Source,General,Semantic Similarity,41.9,36.0
+Llama-3.3-70B-Instruct,Open-Source,General,Natural Language Inference,83.8,83.0
+Llama-3.3-70B-Instruct,Open-Source,General,Event Extraction,24.2,18.2
+Llama-3.3-70B-Instruct,Open-Source,General,Named Entity Recognition,38.5,34.3
+Llama-3.3-70B-Instruct,Open-Source,General,Question Answering,16.7,15.8
+Llama-3.3-70B-Instruct,Open-Source,General,Summarization,32.8,24.5
+medgemma-27b-it,Open-Source,Medical,Text Classification,66.9,65.6
+medgemma-27b-it,Open-Source,Medical,Normalization and Coding,3.3,4.1
+medgemma-27b-it,Open-Source,Medical,Semantic Similarity,44.6,39.6
+medgemma-27b-it,Open-Source,Medical,Natural Language Inference,82.2,85.4
+medgemma-27b-it,Open-Source,Medical,Event Extraction,24.4,18.9
+medgemma-27b-it,Open-Source,Medical,Named Entity Recognition,41.0,41.8
+medgemma-27b-it,Open-Source,Medical,Question Answering,16.7,8.9
+medgemma-27b-it,Open-Source,Medical,Summarization,34.1,21.4

@@ -1,0 +1,41 @@
+model,task,id,direct_score,cot_score,reasoning_trace
+GPT-4o,Task-A,1,90,88,evidence
+GPT-4o,Task-A,2,90,87,evidence supports answer
+GPT-4o,Task-A,3,89,85,evidence supports the final answer
+GPT-4o,Task-A,4,88,83,evidence supports the clinical final answer
+GPT-4o,Task-A,5,87,80,evidence supports the clinical finding and final answer
+GPT-4o,Task-A,6,86,77,evidence supports the clinical finding and excludes another final answer
+GPT-4o,Task-A,7,85,74,evidence supports the clinical finding and excludes another possible final answer
+GPT-4o,Task-A,8,84,71,evidence supports the clinical finding and excludes another possible diagnosis before final answer
+GPT-4o,Task-A,9,83,68,evidence supports the clinical finding and excludes another possible diagnosis before producing the final answer
+GPT-4o,Task-A,10,82,65,evidence supports the clinical finding and excludes another possible diagnosis after reviewing measurements before producing the final answer
+Qwen2.5-72B-Instruct,Task-A,1,88,86,evidence
+Qwen2.5-72B-Instruct,Task-A,2,87,84,evidence supports answer
+Qwen2.5-72B-Instruct,Task-A,3,86,82,evidence supports the final answer
+Qwen2.5-72B-Instruct,Task-A,4,85,79,evidence supports the clinical final answer
+Qwen2.5-72B-Instruct,Task-A,5,84,76,evidence supports the clinical finding and final answer
+Qwen2.5-72B-Instruct,Task-A,6,83,73,evidence supports the clinical finding and excludes another final answer
+Qwen2.5-72B-Instruct,Task-A,7,82,70,evidence supports the clinical finding and excludes another possible final answer
+Qwen2.5-72B-Instruct,Task-A,8,81,67,evidence supports the clinical finding and excludes another possible diagnosis before final answer
+Qwen2.5-72B-Instruct,Task-A,9,80,64,evidence supports the clinical finding and excludes another possible diagnosis before producing the final answer
+Qwen2.5-72B-Instruct,Task-A,10,79,61,evidence supports the clinical finding and excludes another possible diagnosis after reviewing measurements before producing the final answer
+Llama-3.3-70B-Instruct,Task-A,1,86,83,evidence
+Llama-3.3-70B-Instruct,Task-A,2,85,81,evidence supports answer
+Llama-3.3-70B-Instruct,Task-A,3,84,78,evidence supports the final answer
+Llama-3.3-70B-Instruct,Task-A,4,83,75,evidence supports the clinical final answer
+Llama-3.3-70B-Instruct,Task-A,5,82,72,evidence supports the clinical finding and final answer
+Llama-3.3-70B-Instruct,Task-A,6,81,69,evidence supports the clinical finding and excludes another final answer
+Llama-3.3-70B-Instruct,Task-A,7,80,66,evidence supports the clinical finding and excludes another possible final answer
+Llama-3.3-70B-Instruct,Task-A,8,79,63,evidence supports the clinical finding and excludes another possible diagnosis before final answer
+Llama-3.3-70B-Instruct,Task-A,9,78,60,evidence supports the clinical finding and excludes another possible diagnosis before producing the final answer
+Llama-3.3-70B-Instruct,Task-A,10,77,57,evidence supports the clinical finding and excludes another possible diagnosis after reviewing measurements before producing the final answer
+MeLLaMA-70B-chat,Task-A,1,84,80,evidence
+MeLLaMA-70B-chat,Task-A,2,83,78,evidence supports answer
+MeLLaMA-70B-chat,Task-A,3,82,75,evidence supports the final answer
+MeLLaMA-70B-chat,Task-A,4,81,72,evidence supports the clinical final answer
+MeLLaMA-70B-chat,Task-A,5,80,69,evidence supports the clinical finding and final answer
+MeLLaMA-70B-chat,Task-A,6,79,66,evidence supports the clinical finding and excludes another final answer
+MeLLaMA-70B-chat,Task-A,7,78,63,evidence supports the clinical finding and excludes another possible final answer
+MeLLaMA-70B-chat,Task-A,8,77,60,evidence supports the clinical finding and excludes another possible diagnosis before final answer
+MeLLaMA-70B-chat,Task-A,9,76,57,evidence supports the clinical finding and excludes another possible diagnosis before producing the final answer
+MeLLaMA-70B-chat,Task-A,10,75,53,evidence supports the clinical finding and excludes another possible diagnosis after reviewing measurements before producing the final answer

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "example-ext-train-001",
+    "split": "train",
+    "language": "en",
+    "type": "extraction",
+    "instruction": "Extract each explicitly mentioned clinical problem or treatment from the synthetic note. Return one item per line in the following format. DO NOT GIVE ANY EXPLANATION:\nEntity: <text>, type: <problem or treatment>;",
+    "input": "Synthetic note: The patient has asthma and uses an albuterol inhaler.",
+    "output": "Entity: asthma, type: problem;\nEntity: albuterol inhaler, type: treatment;"
+  },
+  {
+    "id": "example-ext-train-002",
+    "split": "train",
+    "language": "en",
+    "type": "extraction",
+    "instruction": "Extract each explicitly mentioned clinical problem or treatment from the synthetic note. Return one item per line in the following format. DO NOT GIVE ANY EXPLANATION:\nEntity: <text>, type: <problem or treatment>;",
+    "input": "Synthetic note: Migraine is treated with sumatriptan.",
+    "output": "Entity: migraine, type: problem;\nEntity: sumatriptan, type: treatment;"
+  },
+  {
+    "id": "example-ext-train-003",
+    "split": "train",
+    "language": "en",
+    "type": "extraction",
+    "instruction": "Extract each explicitly mentioned clinical problem or treatment from the synthetic note. Return one item per line in the following format. DO NOT GIVE ANY EXPLANATION:\nEntity: <text>, type: <problem or treatment>;",
+    "input": "Synthetic note: Hypertension is managed with lisinopril.",
+    "output": "Entity: hypertension, type: problem;\nEntity: lisinopril, type: treatment;"
+  },
+  {
+    "id": "example-ext-train-004",
+    "split": "train",
+    "language": "en",
+    "type": "extraction",
+    "instruction": "Extract each explicitly mentioned clinical problem or treatment from the synthetic note. Return one item per line in the following format. DO NOT GIVE ANY EXPLANATION:\nEntity: <text>, type: <problem or treatment>;",
+    "input": "Synthetic note: The assessment is ankle sprain. The plan includes physical therapy.",
+    "output": "Entity: ankle sprain, type: problem;\nEntity: physical therapy, type: treatment;"
+  },
+  {
+    "id": "example-ext-train-005",
+    "split": "train",
+    "language": "en",
+    "type": "extraction",
+    "instruction": "Extract each explicitly mentioned clinical problem or treatment from the synthetic note. Return one item per line in the following format. DO NOT GIVE ANY EXPLANATION:\nEntity: <text>, type: <problem or treatment>;",
+    "input": "Synthetic note: Seasonal allergies improved after cetirizine.",
+    "output": "Entity: seasonal allergies, type: problem;\nEntity: cetirizine, type: treatment;"
+  },
+  {
+    "id": "example-ext-dev-001",
+    "split": "dev",
+    "language": "en",
+    "type": "extraction",
+    "instruction": "Extract each explicitly mentioned clinical problem or treatment from the synthetic note. Return one item per line in the following format. DO NOT GIVE ANY EXPLANATION:\nEntity: <text>, type: <problem or treatment>;",
+    "input": "Synthetic note: Dermatitis is treated with topical hydrocortisone.",
+    "output": "Entity: dermatitis, type: problem;\nEntity: topical hydrocortisone, type: treatment;"
+  },
+  {
+    "id": "example-ext-test-001",
+    "split": "test",
+    "language": "en",
+    "type": "extraction",
+    "instruction": "Extract each explicitly mentioned clinical problem or treatment from the synthetic note. Return one item per line in the following format. DO NOT GIVE ANY EXPLANATION:\nEntity: <text>, type: <problem or treatment>;",
+    "input": "Synthetic note: The patient has reflux and starts omeprazole.",
+    "output": "Entity: reflux, type: problem;\nEntity: omeprazole, type: treatment;"
+  },
+  {
+    "id": "example-ext-test-002",
+    "split": "test",
+    "language": "en",
+    "type": "extraction",
+    "instruction": "Extract each explicitly mentioned clinical problem or treatment from the synthetic note. Return one item per line in the following format. DO NOT GIVE ANY EXPLANATION:\nEntity: <text>, type: <problem or treatment>;",
+    "input": "Synthetic note: Knee osteoarthritis is managed with exercise therapy.",
+    "output": "Entity: knee osteoarthritis, type: problem;\nEntity: exercise therapy, type: treatment;"
+  }
+]

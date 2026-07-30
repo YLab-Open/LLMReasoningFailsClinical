@@ -1,0 +1,34 @@
+{
+  "prompt_variants": [
+    {
+      "id": "prompt_1",
+      "is_primary": true,
+      "direct_answer": "Return your answer in the following format. DO NOT GIVE ANY EXPLANATION:",
+      "explicit_reasoning": "Solve it in a step-by-step fashion, return your answer in the following format, PROVIDE DETAILED ANALYSIS BEFORE THE RESULT:"
+    },
+    {
+      "id": "prompt_2",
+      "is_primary": false,
+      "direct_answer": "Provide only the final answer in the format below. Do not include any reasoning or explanation.",
+      "explicit_reasoning": "Reason through this task step by step like a clinical expert, then return your final answer in the given format:"
+    },
+    {
+      "id": "prompt_3",
+      "is_primary": false,
+      "direct_answer": "Output your answer strictly using the following format. Explanations are not allowed.",
+      "explicit_reasoning": "Let's use step by step inductive reasoning, given the clinical nature of the task. Return your final answer in the following format:"
+    },
+    {
+      "id": "prompt_4",
+      "is_primary": false,
+      "direct_answer": "Respond using the exact format specified. Do not add any additional commentary.",
+      "explicit_reasoning": "Determine the answer to the task given the clinical context in a step by step fashion. Give your final answer in the format below:"
+    },
+    {
+      "id": "prompt_5",
+      "is_primary": false,
+      "direct_answer": "Return the final answer exactly as outlined below without providing any justification or reasoning.",
+      "explicit_reasoning": "Let's break the task into multiple steps and reason step by step as a clinician would. Then, provide your final answer in the specified format:"
+    }
+  ]
+}

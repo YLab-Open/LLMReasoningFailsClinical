@@ -1,0 +1,21 @@
+dir_dataset:
+  - inference/dataset_example
+dir_result:
+  - experiment/overall_performance/result
+dir_performance: experiment/overall_performance/performance
+
+models: all
+prompt_modes:
+  - direct
+  - cot
+task_types:
+  - clf
+  - ext
+tasks:
+  - Example-Classification
+  - Example-Extraction
+
+bootstrap: 1000
+seed: 42
+sample_eval_index: 0
+print_summary: false

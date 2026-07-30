@@ -1,0 +1,22 @@
+# Paths are replaced once per variant by experiment.prompt_variants.run.
+dir_dataset:
+  - experiment/prompt_variants/generated/prompt_1
+dir_result:
+  - experiment/prompt_variants/result/prompt_1
+dir_performance: experiment/prompt_variants/performance/prompt_1
+
+models: all
+prompt_modes:
+  - direct
+  - cot
+task_types:
+  - clf
+  - ext
+tasks:
+  - Example-Classification
+  - Example-Extraction
+
+bootstrap: 1000
+seed: 42
+sample_eval_index: 0
+print_summary: false

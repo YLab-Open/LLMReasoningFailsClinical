@@ -1,0 +1,13 @@
+model,model_type,model_domain,direct_valid_response_rate,cot_valid_response_rate,few_shot_valid_response_rate
+gpt-4o,Proprietary,General,0.992,0.987,0.998
+gemini-2.5-flash,Proprietary,General,0.989,0.989,0.997
+DeepSeek-R1,Open-Source,General,0.993,0.989,0.99
+Qwen3-Next-80B-A3B-Thinking,Open-Source,General,0.996,0.994,0.998
+Athene-V2-Chat,Open-Source,General,0.999,0.983,0.999
+Qwen2.5-72B-Instruct,Open-Source,General,0.999,0.982,0.999
+Llama-3.3-70B-Instruct,Open-Source,General,0.988,0.993,0.997
+medgemma-27b-it,Open-Source,Medical,0.991,0.992,0.999
+HuatuoGPT-o1-72B,Open-Source,Medical,0.998,0.994,0.999
+MeLLaMA-70B-chat,Open-Source,Medical,0.942,0.874,0.837
+gemma-3-1b-it,Open-Source,General,0.746,0.733,0.943
+meditron-7b,Open-Source,Medical,0.508,0.521,0.72

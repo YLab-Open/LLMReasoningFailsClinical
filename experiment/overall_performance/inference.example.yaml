@@ -1,0 +1,21 @@
+engine: vllm
+mode: test
+
+experiments:
+  - [direct, greedy, 42]
+  - [cot, greedy, 42]
+
+batch_size: 8
+save_every_n_batches: 20
+save_input: true
+gpu_memory_util: 0.90
+max_token_all: 4096
+max_token_input: 3584
+max_token_output: 512
+
+dir_dataset: inference/dataset_example
+dir_result: experiment/overall_performance/result
+
+tasks:
+  - Example-Classification
+  - Example-Extraction

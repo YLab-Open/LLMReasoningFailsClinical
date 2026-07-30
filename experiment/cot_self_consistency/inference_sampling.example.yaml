@@ -1,0 +1,23 @@
+engine: vllm
+mode: test
+
+experiments:
+  - [direct, sampling, 42]
+  - [cot, sampling, 42]
+
+batch_size: 8
+save_input: true
+gpu_memory_util: 0.80
+sample_size: 5
+temperature: 1.0
+top_p: 1.0
+top_k: 0
+max_token_all: 4096
+max_token_input: 3584
+max_token_output: 512
+
+dir_dataset: inference/dataset_example
+dir_result: experiment/cot_self_consistency/result_samples
+
+tasks:
+  - Example-Classification

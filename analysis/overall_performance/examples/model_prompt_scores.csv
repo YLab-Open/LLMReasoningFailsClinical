@@ -1,0 +1,13 @@
+model,model_type,model_domain,direct_score,direct_ci_low,direct_ci_high,cot_score,cot_ci_low,cot_ci_high,few_shot_score,few_shot_ci_low,few_shot_ci_high,paired_p_value
+gpt-4o,Proprietary,General,44.2,43.4,45.0,40.7,39.9,41.4,52.6,51.8,53.4,2.443572024473921e-07
+gemini-2.5-flash,Proprietary,General,44.8,44.1,45.6,43.3,42.5,44.1,53.4,52.6,54.2,1.771443786835004e-06
+DeepSeek-R1,Open-Source,General,44.2,43.5,45.0,42.1,41.3,42.9,51.4,50.6,52.2,2.736571214901704e-05
+Qwen3-Next-80B-A3B-Thinking,Open-Source,General,43.9,43.1,44.6,42.9,42.1,43.7,50.9,50.1,51.7,0.0001014117618984377
+Athene-V2-Chat,Open-Source,General,41.7,40.9,42.5,39.3,38.6,40.1,50.7,49.8,51.5,0.0008039887410541617
+Qwen2.5-72B-Instruct,Open-Source,General,41.6,40.8,42.4,38.9,38.1,39.7,51.0,50.2,51.8,0.0001110087174958699
+Llama-3.3-70B-Instruct,Open-Source,General,39.9,39.1,40.7,36.8,36.1,37.6,49.5,48.7,50.3,0.001279680411305202
+medgemma-27b-it,Open-Source,Medical,40.8,40.0,41.6,38.2,37.5,38.9,52.0,51.1,52.8,0.0346585832064745
+HuatuoGPT-o1-72B,Open-Source,Medical,41.0,40.2,41.8,38.1,37.4,38.9,50.2,49.4,51.1,4.041471290416849e-05
+MeLLaMA-70B-chat,Open-Source,Medical,32.3,31.5,33.1,29.2,28.4,30.1,32.9,32.1,33.7,6.283910384197819e-06
+gemma-3-1b-it,Open-Source,General,15.7,15.0,16.4,13.5,12.8,14.2,25.9,25.1,26.7,0.02156982074146311
+meditron-7b,Open-Source,Medical,9.5,8.9,10.2,9.5,8.9,10.1,17.0,16.3,17.7,0.9983389401234428

@@ -1,0 +1,23 @@
+dir_dataset:
+  - experiment/cot_few_shot/generated
+dir_result:
+  - experiment/cot_few_shot/result
+dir_performance: experiment/cot_few_shot/performance
+
+models: all
+prompt_modes:
+  - direct
+  - cot
+  - direct-5-shot
+  - cot-5-shot
+task_types:
+  - clf
+  - ext
+tasks:
+  - Example-Classification
+  - Example-Extraction
+
+bootstrap: 1000
+seed: 42
+sample_eval_index: 0
+print_summary: true

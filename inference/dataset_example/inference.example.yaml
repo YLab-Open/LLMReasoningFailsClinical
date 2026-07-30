@@ -1,0 +1,24 @@
+# Minimal public inference configuration.
+engine: vllm
+mode: test
+
+experiments:
+  - [direct, greedy, 42]
+  - [cot, greedy, 42]
+
+batch_size: 8
+save_every_n_batches: null
+save_input: true
+gpu_memory_util: 0.80
+max_token_all: 4096
+max_token_input: 3584
+max_token_output: 512
+
+dir_dataset: inference/dataset_example
+dir_result: result_example
+
+tasks:
+  - Example-Classification
+  - Example-Extraction
+  # Generation metrics may download metric models on first use.
+  # - Example-Generation

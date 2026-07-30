@@ -1,0 +1,13 @@
+id,correct,input_text,reasoning_trace
+1,true,Patient has pneumonia,antibiotic treatment improves infection
+2,true,Patient has diabetes,insulin treatment controls disease
+3,true,Patient has asthma,bronchodilator treatment improves symptoms
+4,true,Patient has infection,antibiotic therapy targets disease
+5,true,Patient has thrombosis,anticoagulation treatment addresses disease
+6,true,Patient has hypertension,therapy controls chronic disease
+7,false,Platelets are low,plt 45 creates numeric uncertainty
+8,false,Pulmonary testing is abnormal,pft 32 creates measurement confusion
+9,false,Temperature is elevated,ct 39.5 may indicate numeric mismatch
+10,false,Oxygen saturation is reduced,spo2 82 percent creates unit confusion
+11,false,Blood pressure is reduced,bp 85 mmhg creates numeric uncertainty
+12,false,Dose is documented,2.5 mg creates unit mismatch
