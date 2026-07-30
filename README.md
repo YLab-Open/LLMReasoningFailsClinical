@@ -18,8 +18,13 @@ CoT-style ER prompting.
 
 ### Study overview
 
-- [Figure 1: Study workflow](fig/figure1_workflow.pdf)
-- [Figure 2: Overall performance across tasks and models](fig/figure2_overall_performance.pdf)
+**Figure 1. Study workflow**
+
+![Study workflow](fig/overall_workflow.svg)
+
+**Figure 2. Overall performance across tasks and models**
+
+![Overall performance across tasks and models](fig/overall_performance_comparison.svg)
 
 ## Quick start
 
@@ -124,20 +129,3 @@ pytest -q
 ## License
 
 This repository is distributed under the terms in `LICENSE`.
-
-## 📚 Citation
-
-If you find this work useful for your research or applications, please cite:
-
-```bibtex
-@article{wu2025chain,
-    title={Why Chain of Thought Fails in Clinical Text Understanding},
-    author={Wu, Jiageng and Xie, Kevin and Gu, Bowen and Kr{\"u}ger, Nils and Lin, Kueiyu Joshua and Yang, Jie},
-    journal={arXiv preprint arXiv:2509.21933},
-    year={2025},
-    archivePrefix={arXiv},
-    eprint={2509.21933},
-    primaryClass={cs.CL},
-    url={https://arxiv.org/abs/2509.21933}
-}
-```
