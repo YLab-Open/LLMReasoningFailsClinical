@@ -20,11 +20,11 @@ CoT-style ER prompting.
 
 **Figure 1. Study workflow**
 
-![Study workflow](fig/overall_workflow.svg)
+![Study workflow](fig/workflow.svg)
 
 **Figure 2. Overall performance across tasks and models**
 
-![Overall performance across tasks and models](fig/overall_performance_comparison.svg)
+![Overall performance across tasks and models](fig/overall_performance.svg)
 
 ## Quick start
 
